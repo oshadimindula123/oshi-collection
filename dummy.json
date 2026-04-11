@@ -1,0 +1,263 @@
+{
+  "brand": {
+    "name": "OSHI",
+    "tagline": "The Art of Carrying",
+    "founded": "2024",
+    "description": "Where craftsmanship meets contemporary elegance. Each piece is a testament to refined luxury."
+  },
+  "navigation": [
+    { "label": "New Arrivals", "href": "#new-arrivals" },
+    { "label": "Handbags", "href": "#handbags" },
+    { "label": "Totes", "href": "#totes" },
+    { "label": "Clutches", "href": "#clutches" },
+    { "label": "Collections", "href": "#collections" },
+    { "label": "About", "href": "#about" }
+  ],
+  "hero": {
+    "title": "New Collection",
+    "subtitle": "Spring / Summer 2025",
+    "description": "Discover the art of understated luxury. Bags crafted for those who value elegance above all.",
+    "cta": "Explore Collection",
+    "image": "images/1.jpeg"
+  },
+  "featured": {
+    "title": "Featured Piece",
+    "subtitle": "The Icon",
+    "description": "Our signature silhouette — reimagined for the modern era. Handcrafted from the finest full-grain leather.",
+    "image": "images/2.jpeg",
+    "price": "$1,290"
+  },
+  "categories": [
+    {
+      "id": 1,
+      "name": "Handbags",
+      "image": "images/3.jpeg",
+      "count": "24 styles"
+    },
+    {
+      "id": 2,
+      "name": "Totes",
+      "image": "images/4.jpeg",
+      "count": "18 styles"
+    },
+    {
+      "id": 3,
+      "name": "Clutches",
+      "image": "images/5.jpeg",
+      "count": "12 styles"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Lady Oshi",
+      "category": "Handbags",
+      "price": 1290,
+      "currency": "$",
+      "description": "A timeless silhouette in supple calfskin. Structured elegance for every occasion.",
+      "colors": ["Noir", "Ivory", "Cognac"],
+      "image": "images/6.jpeg",
+      "tag": "New",
+      "featured": true
+    },
+    {
+      "id": 2,
+      "name": "Riviera Tote",
+      "category": "Totes",
+      "price": 980,
+      "currency": "$",
+      "description": "Spacious and sophisticated. The quintessential everyday companion.",
+      "colors": ["Sand", "Noir", "Blush"],
+      "image": "images/7.jpeg",
+      "tag": "Bestseller",
+      "featured": true
+    },
+    {
+      "id": 3,
+      "name": "Soir Clutch",
+      "category": "Clutches",
+      "price": 650,
+      "currency": "$",
+      "description": "An evening essential. Minimal form, maximal impact.",
+      "colors": ["Noir", "Gold", "Ivory"],
+      "image": "images/8.jpeg",
+      "tag": "Limited",
+      "featured": true
+    },
+    {
+      "id": 4,
+      "name": "Maison Shoulder",
+      "category": "Handbags",
+      "price": 1450,
+      "currency": "$",
+      "description": "Architectural lines meet supple leather. A statement in every room.",
+      "colors": ["Bordeaux", "Noir", "Camel"],
+      "image": "images/9.jpeg",
+      "tag": "New",
+      "featured": false
+    },
+    {
+      "id": 5,
+      "name": "Lumière Mini",
+      "category": "Handbags",
+      "price": 890,
+      "currency": "$",
+      "description": "Small in scale, grand in presence. Compact luxury redefined.",
+      "colors": ["Blush", "Ivory", "Noir"],
+      "image": "images/10.jpeg",
+      "tag": "",
+      "featured": false
+    },
+    {
+      "id": 6,
+      "name": "Grand Voyage",
+      "category": "Totes",
+      "price": 1120,
+      "currency": "$",
+      "description": "From boardroom to weekend escape. Effortless versatility.",
+      "colors": ["Tan", "Noir", "Forest"],
+      "image": "images/11.jpeg",
+      "tag": "",
+      "featured": false
+    },
+    {
+      "id": 7,
+      "name": "Soirée Minaudière",
+      "category": "Clutches",
+      "price": 720,
+      "currency": "$",
+      "description": "An heirloom for the modern woman. Hand-finished metal hardware.",
+      "colors": ["Gold", "Silver", "Rose Gold"],
+      "image": "images/12.jpeg",
+      "tag": "Limited",
+      "featured": false
+    },
+    {
+      "id": 8,
+      "name": "Atelier Bucket",
+      "category": "Handbags",
+      "price": 1050,
+      "currency": "$",
+      "description": "Relaxed structure, refined detail. The artist's everyday essential.",
+      "colors": ["Cognac", "Noir", "Rust"],
+      "image": "images/13.jpeg",
+      "tag": "Bestseller",
+      "featured": false
+    },
+    {
+      "id": 9,
+      "name": "Côte d'Azur",
+      "category": "Totes",
+      "price": 860,
+      "currency": "$",
+      "description": "Sun-kissed and effortless. Summer's most coveted carryall.",
+      "colors": ["Ecru", "Bleu", "Terracotta"],
+      "image": "images/14.jpeg",
+      "tag": "New",
+      "featured": false
+    },
+    {
+      "id": 10,
+      "name": "Nuit Envelope",
+      "category": "Clutches",
+      "price": 540,
+      "currency": "$",
+      "description": "The sleekest envelope silhouette. A whisper of sophistication.",
+      "colors": ["Noir", "Ivory", "Blush"],
+      "image": "images/15.jpeg",
+      "tag": "",
+      "featured": false
+    },
+    {
+      "id": 11,
+      "name": "Classique Flap",
+      "category": "Handbags",
+      "price": 1680,
+      "currency": "$",
+      "description": "The quintessential flap bag. Heritage quilting, modern soul.",
+      "colors": ["Noir", "Beige", "Navy"],
+      "image": "images/16.jpeg",
+      "tag": "Icon",
+      "featured": false
+    },
+    {
+      "id": 12,
+      "name": "Jardin Woven",
+      "category": "Totes",
+      "price": 790,
+      "currency": "$",
+      "description": "Artisanal weave meets refined structure. Nature-inspired craftsmanship.",
+      "colors": ["Natural", "Noir", "Sage"],
+      "image": "images/17.jpeg",
+      "tag": "",
+      "featured": false
+    },
+    {
+      "id": 13,
+      "name": "Bijou Frame",
+      "category": "Clutches",
+      "price": 880,
+      "currency": "$",
+      "description": "A jewel-frame evening piece. Conversation-starting elegance.",
+      "colors": ["Gold", "Antique Silver"],
+      "image": "images/18.jpeg",
+      "tag": "Limited",
+      "featured": false
+    },
+    {
+      "id": 14,
+      "name": "Oshi Signature",
+      "category": "Handbags",
+      "price": 2100,
+      "currency": "$",
+      "description": "Our most iconic piece. Embossed monogram leather, hand-stitched finish.",
+      "colors": ["Noir", "Cognac", "Ivory"],
+      "image": "images/19.png",
+      "tag": "Signature",
+      "featured": false
+    },
+    {
+      "id": 15,
+      "name": "La Perle",
+      "category": "Clutches",
+      "price": 1100,
+      "currency": "$",
+      "description": "A collector's piece. Pearl-embellished closure, satin lining.",
+      "colors": ["Ivory", "Blush"],
+      "image": "images/20.png",
+      "tag": "Limited",
+      "featured": false
+    }
+  ],
+  "lookbook": [
+    { "id": 1, "image": "images/1.jpeg", "caption": "Evening in Paris" },
+    { "id": 2, "image": "images/2.jpeg", "caption": "The Sunday Edit" },
+    { "id": 3, "image": "images/3.jpeg", "caption": "Côte d'Azur Mood" },
+    { "id": 4, "image": "images/4.jpeg", "caption": "Gallery Opening" }
+  ],
+  "testimonials": [
+    {
+      "id": 1,
+      "quote": "The craftsmanship is extraordinary. Every detail is considered, every stitch deliberate.",
+      "author": "Sofia M.",
+      "location": "Milan"
+    },
+    {
+      "id": 2,
+      "quote": "I've owned luxury bags my entire life. Oshi stands alone in its category.",
+      "author": "Camille R.",
+      "location": "Paris"
+    },
+    {
+      "id": 3,
+      "quote": "Worth every penny. These bags age like fine wine.",
+      "author": "Isabella K.",
+      "location": "London"
+    }
+  ],
+  "about": {
+    "title": "The Oshi Atelier",
+    "story": "Born from a passion for exceptional craft, Oshi was founded on a singular belief: that a bag should be both art and companion. Each piece passes through the hands of master artisans, spending over 40 hours in creation before it is deemed worthy of the Oshi name.",
+    "values": ["Craftsmanship", "Timelessness", "Sustainability", "Exclusivity"]
+  }
+}
