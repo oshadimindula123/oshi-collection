@@ -1,0 +1,200 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@200;300;400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --ivory: #FAF8F4;
+    --noir: #0D0D0D;
+    --gold: #B8995A;
+    --gold-light: #D4B87A;
+    --warm-grey: #8A8580;
+    --stone: #E8E4DE;
+    --blush: #E8D5C9;
+    --newsletter-bg: #0D0D0D;
+  }
+
+  .dark {
+    --ivory: #1A1A1A;
+    --noir: #F5F5F5;
+    --gold: #D4B87A;
+    --gold-light: #B8995A;
+    --warm-grey: #B8B3AE;
+    --stone: #2A2A2A;
+    --blush: #3A3A3A;
+    --newsletter-bg: #0D0D0D;
+  }
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'Jost', sans-serif;
+    background: var(--ivory);
+    color: var(--noir);
+    overflow-x: hidden;
+  }
+
+  ::-webkit-scrollbar {
+    width: 4px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: var(--stone);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--gold);
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: 'Cormorant Garamond', serif;
+  }
+
+  .font-body {
+    font-family: 'Jost', sans-serif;
+  }
+
+  .text-ivory {
+    color: var(--ivory);
+  }
+
+  .text-noir {
+    color: var(--noir);
+  }
+
+  .text-gold {
+    color: var(--gold);
+  }
+
+  .text-warm-grey {
+    color: var(--warm-grey);
+  }
+
+  .bg-ivory {
+    background-color: var(--ivory);
+  }
+
+  .bg-noir {
+    background-color: var(--noir);
+  }
+
+  .bg-gold {
+    background-color: var(--gold);
+  }
+
+  .bg-stone {
+    background-color: var(--stone);
+  }
+
+  .border-gold {
+    border-color: var(--gold);
+  }
+
+  .border-stone {
+    border-color: var(--stone);
+  }
+
+  .cursor-interactive {
+    cursor: pointer;
+  }
+
+  .z-100 {
+    z-index: 100;
+  }
+
+  .z-200 {
+    z-index: 200;
+  }
+
+  .z-300 {
+    z-index: 300;
+  }
+
+  .z-500 {
+    z-index: 500;
+  }
+
+  .z-1000 {
+    z-index: 1000;
+  }
+
+  .scale-105 {
+    transform: scale(1.05);
+  }
+
+  .scale-106 {
+    transform: scale(1.06);
+  }
+
+  .scale-107 {
+    transform: scale(1.07);
+  }
+
+  .duration-350 {
+    transition-duration: 350ms;
+  }
+
+  .duration-400 {
+    transition-duration: 400ms;
+  }
+
+  .duration-600 {
+    transition-duration: 600ms;
+  }
+
+  .duration-700 {
+    transition-duration: 700ms;
+  }
+
+  .animate-fade-up {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+
+  .animate-fade-up.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .animation-delay-150 {
+    transition-delay: 0.15s;
+  }
+
+  .animation-delay-200 {
+    transition-delay: 0.2s;
+  }
+
+  @keyframes marquee {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-50%);
+    }
+  }
+
+  .animate-marquee {
+    animation: marquee 30s linear infinite;
+  }
+
+  .animate-marquee:hover {
+    animation-play-state: paused;
+  }
+
+  .w-70 {
+    width: 280px;
+  }
+}
